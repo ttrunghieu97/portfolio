@@ -76,7 +76,7 @@ export default function About() {
                 role="button"
                 target="_blank"
 
-                href={`${process.env.NEXT_PUBLIC_APP_URL}/resume/tetrunghieu_resume.pdf`}
+                href="/resume/tetrunghieu_resume.pdf"
               >
                 <span>Get Resume</span>
                 <MdDownload size={16} />
