@@ -75,7 +75,8 @@ export default function About() {
                 className="flex items-center gap-1 hover:gap-3 rounded-full bg-gradient-to-r from-pink-500 to-violet-600 px-3 md:px-8 py-3 md:py-4 text-center text-xs md:text-sm font-medium uppercase tracking-wider text-white no-underline transition-all duration-200 ease-out hover:text-white hover:no-underline md:font-semibold"
                 role="button"
                 target="_blank"
-                href="https://drive.google.com/"
+
+                href={`${process.env.NEXT_PUBLIC_APP_URL}/resume/tetrunghieu_resume.pdf`}
               >
                 <span>Get Resume</span>
                 <MdDownload size={16} />
@@ -85,8 +86,8 @@ export default function About() {
           <div className="flex justify-center order-1 lg:order-2">
             <Image
               src='/profile.png'
-              width={550}
-              height={550}
+              width={450}
+              height={450}
               alt="ttrunghieu97"
             />
           </div>

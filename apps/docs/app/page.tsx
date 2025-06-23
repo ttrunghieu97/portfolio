@@ -5,7 +5,7 @@ import Timeline from "./components/timeline";
 import About from "./components/about";
 import Skills from "./components/skills";
 
-export default async function Home() {
+export default function Home() {
 
   return (
     <div suppressHydrationWarning >

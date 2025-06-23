@@ -81,7 +81,7 @@ import kubernetes from '../app/assets/svg/skills/kubernetes.svg'
 import linux from '../app/assets/svg/skills/linux.svg'
 import sqlalchemy from '../app/assets/svg/skills/sqlalchemy.svg'
 import fastapi from '../app/assets/svg/skills/fastapi.svg'
-
+import directus from '../app/assets/svg/skills/directus.svg'
 
 
 export const skillsImage = (skill: string) => {
@@ -251,6 +251,8 @@ export const skillsImage = (skill: string) => {
       return sqlalchemy;
     case 'fastapi':
       return fastapi;
+    case 'directus':
+      return directus;
     default:
       break;
   }

@@ -14,5 +14,14 @@
       "cache": false,
       "persistent": true
     }
-  }
+  },
+  "globalEnv": [
+    "EMAIL_ADDRESS",
+    "GMAIL_PASSKEY",
+    "TELEGRAM_BOT_TOKEN",
+    "TELEGRAM_CHAT_ID",
+    "NEXT_PUBLIC_APP_URL",
+    "NEXT_PUBLIC_GTM",
+    "NEXT_PUBLIC_RECAPTCHA_SECRET_KEY"
+  ]
 }

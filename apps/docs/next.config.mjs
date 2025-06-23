@@ -8,6 +8,8 @@ const nextConfig = {
       "ijeecs.iaescore.com",
       "etasr.com",
       "pub.mdpi-res.com",
+      "tapchinongnghiep.vn",
+      "hnuejs.edu.vn",
     ],
   },
 };

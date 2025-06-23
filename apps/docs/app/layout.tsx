@@ -6,10 +6,14 @@ import ScrollToTop from "./components/helper/scroll-to-top";
 import Navbar from "./components/navbar";
 import "./css/card.scss";
 import "./css/globals.scss";
+import { Icon } from "lucide-react";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
   title: "ttrunghieu97's portfolio",
+  icons: {
+    icon: '/favicon.svg',
+  },
   description:
     "This is the portfolio of ttrunghieu97 - Bachelor of Information Technology",
 };
