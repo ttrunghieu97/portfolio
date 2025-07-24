@@ -14,7 +14,7 @@ export async function POST(request) {
         message: "Captcha verification success!!",
         success: true,
       })
-    };
+    }
 
     return NextResponse.json({
       error: "Captcha verification failed!",
@@ -26,4 +26,4 @@ export async function POST(request) {
       success: false,
     }, { status: 500 });
   }
-};
+}

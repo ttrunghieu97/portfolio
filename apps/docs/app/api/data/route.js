@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-export async function GET(request) {
+export async function GET() {
   return NextResponse.json({
     success: true,
     message: 'hle!',
@@ -8,4 +8,4 @@ export async function GET(request) {
       message: 'Message and email sent successfully!',
     }
   }, { status: 200 });
-};
+}
