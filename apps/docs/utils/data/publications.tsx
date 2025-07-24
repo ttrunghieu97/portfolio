@@ -21,7 +21,7 @@ export const publications = [
     cover_image: "https://etasr.com/public/journals/1/pageHeaderLogoImage_en_US.png",
     published_at: "2 August 2024",
     url: "https://etasr.com/index.php/ETASR/article/view/7611",
-    title: "TQU-SLAM Benchmark Feature-based Dataset for Building Monocular VO (Ready for publication)",
+    title: "TQU-SLAM Benchmark Feature-based Dataset for Building Monocular VO",
   },
   {
     cover_image: "https://pub.mdpi-res.com/img/journals/futureinternet-logo.png?8600e93ff98dbf14",
@@ -33,7 +33,7 @@ export const publications = [
     cover_image: "https://tckh.daihoctantrao.edu.vn/public/journals/2/cover_issue_44_vi_VN.png",
     published_at: "2024",
     url: "",
-    title: "Fine-tuning VO estimation model based on deep learning of TQU-SLAM benchmark dataset",
+    title: "Fine-tuning VO estimation model based on deep learning of TQU-SLAM benchmark dataset (Ready for publication)",
   },
   {
     cover_image: "https://tckh.daihoctantrao.edu.vn/public/journals/2/cover_issue_44_vi_VN.png",
