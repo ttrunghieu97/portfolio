@@ -10,6 +10,7 @@ const nextConfig = {
       "pub.mdpi-res.com",
       "tapchinongnghiep.vn",
       "hnuejs.edu.vn",
+      "placehold.co",
     ],
   },
 };

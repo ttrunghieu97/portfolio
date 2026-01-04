@@ -21,8 +21,8 @@ export const timeline = [
   },
   {
     id: 3,
-    title: 'Looking for Job ',
-    company: "",
+    title: 'IT Help Desk',
+    company: "Bach Thao Ngan",
     duration: "(May 2025 - Present)"
   },
 ]

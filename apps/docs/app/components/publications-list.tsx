@@ -1,3 +1,5 @@
+"use client";
+
 import { timeConverter } from '@utils/time-converter';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -5,6 +7,7 @@ import { BsHeartFill } from 'react-icons/bs';
 import { FaCommentAlt } from 'react-icons/fa';
 import { publications } from '@utils/data/publications';
 import { FaArrowRight } from 'react-icons/fa';
+import { useState } from 'react';
 
 interface Publication {
   cover_image: string;
@@ -14,15 +17,19 @@ interface Publication {
 }
 
 function PublicationsCard({ publications }: { publications: Publication }) {
+  const [src, setSrc] = useState(publications.cover_image);
+
   return (
     <div className="border border-[#1d293a] hover:border-[#464c6a] transition-all duration-500 bg-[#1b203e] rounded-lg relative group">
       <div className="h-44 lg:h-52 w-auto cursor-pointer overflow-hidden rounded-t-lg">
         <Image
-          src={publications.cover_image}
+          src={src}
           height={1080}
           width={1920}
           alt="publications Cover"
           className='h-full w-full group-hover:scale-110 transition-all duration-300'
+          unoptimized={true}
+          onError={() => setSrc("https://placehold.co/600x400.png")}
         />
       </div>
       <Link target='_blank' href={publications.url}>
