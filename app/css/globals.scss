@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  color: #d3d8e8;
+  background-color: #0d1224;
+}
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Glow card effect */
+.glow-container {
+  --spread: 80;
+  --blur: 12;
+  --gap: 32;
+}
+.glow-card {
+  --active: 0;
+  --start: 0;
+  position: relative;
+}
+.glows {
+  pointer-events: none;
+  position: absolute;
+  inset: calc(var(--gap) * -1px);
+  border-radius: inherit;
+  opacity: var(--active);
+  transition: opacity 0.3s;
+}
+.glows::before,
+.glows::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: conic-gradient(
+    from calc(var(--start) * 1deg) at 50% 50%,
+    transparent 0deg,
+    rgba(130, 40, 236, 0.6) 60deg,
+    transparent 120deg,
+    rgba(22, 242, 179, 0.4) 180deg,
+    transparent 240deg,
+    rgba(246, 166, 35, 0.3) 300deg,
+    transparent 360deg
+  );
+  mask: linear-gradient(#000, transparent 60%);
+  -webkit-mask: linear-gradient(#000, transparent 60%);
+}
+.glows::after {
+  filter: blur(calc(var(--blur) * 1px));
+  background: radial-gradient(
+    farthest-side at calc(var(--x, 50%) * 1px) calc(var(--y, 50%) * 1px),
+    rgba(130, 40, 236, 0.3),
+    transparent
+  );
+}

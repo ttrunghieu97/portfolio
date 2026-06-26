@@ -1,0 +1,17 @@
+export const skillsData = [
+  'HTML',
+  'CSS',
+  'Typescript',
+  'Next JS',
+  'Tailwind',
+  'MongoDB',
+  'MySQL',
+  'Git',
+  'Docker',
+  'Nginx',
+  'Directus',
+  'Microsoft Office',
+  'Python',
+  'OpenCV',
+  'Tensorflow',
+]
